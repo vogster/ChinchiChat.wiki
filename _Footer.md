@@ -1,0 +1,1 @@
+[Chinchi Chat](https://github.com/vogster/ChinchiChat) · [Релизы](https://github.com/vogster/ChinchiChat/releases) · [Сообщить об ошибке](https://github.com/vogster/ChinchiChat/issues) · Лицензия AGPL-3.0
